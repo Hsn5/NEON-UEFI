@@ -12,15 +12,15 @@ Clean-room Windows UEFI Boot Manager & EFI System Partition (ESP) GUI built from
 
 ### Safe Demo Mode (No Admin Required)
 ```powershell
-python C:\Users\hsn\.gemini\antigravity\scratch\neon-uefi\main.py --demo
+python main.py --demo
 ```
 
 ### Live UEFI Mode (Run from Elevated Administrator Shell)
 ```powershell
-python C:\Users\hsn\.gemini\antigravity\scratch\neon-uefi\main.py
+python main.py
 ```
 
 ## Verify
 ```powershell
-python -m unittest discover -s C:\Users\hsn\.gemini\antigravity\scratch\neon-uefi\tests -v
+python -m unittest discover -s tests -v
 ```
